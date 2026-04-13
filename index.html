@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SURASA JYOTHI | Breathe Better. Heal Naturally.</title>
+  <meta name="description" content="Ayurvedic relief for sore throat, stuffy nose, cold & headaches." />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            deepGreen: '#0E4D3A',
+            sageGreen: '#B7D4C1',
+            ivory: '#F7F4EE',
+            mutedGold: '#C7A76C',
+            darkContrast: '#072b20'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Inter"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-ivory text-deepGreen font-sans antialiased overflow-x-hidden selection:bg-mutedGold selection:text-white">
+
+  <!-- Nav -->
+  <nav class="fixed top-0 w-full z-50 px-6 py-4 flex justify-between items-center transition-all duration-300" id="navbar">
+    <div class="text-xl font-serif font-bold tracking-widest text-deepGreen" id="logo">SURASA JYOTHI</div>
+    <a href="https://wa.me/919995095222" class="px-6 py-2 rounded-full bg-deepGreen text-white text-sm font-medium hover:bg-darkContrast transition-colors duration-300 shadow-md">
+      Order Now
+    </a>
+  </nav>
+
+  <!-- Hero Section Sequence -->
+  <section class="hero-sequence-section relative w-full bg-ivory" style="height: 400vh;">
+    <div class="sticky top-0 w-full h-screen overflow-hidden flex items-center justify-center bg-ivory" id="hero-sequence-container">
+      <!-- Canvas for image sequence -->
+      <canvas id="hero-canvas" class="absolute inset-0 w-full h-full object-cover z-0"></canvas>
+      
+      <!-- Background overlay for text contrast -->
+      <div class="absolute inset-0 bg-black/10 z-0"></div>
+      
+      <!-- Text overlays -->
+      <div class="relative z-10 w-full h-full max-w-7xl mx-auto px-6 pointer-events-none">
+        
+        <!-- Text 1 -->
+        <div class="absolute inset-0 flex flex-col items-center justify-center hero-text" id="hero-text-1">
+          <p class="uppercase tracking-[0.4em] text-sm md:text-md mb-6 font-medium text-white drop-shadow-md">Surasa Jyothi</p>
+          <h1 class="text-6xl md:text-8xl font-serif font-semibold leading-tight text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.5)] text-center">
+            Breathe Better.<br/>Heal Naturally.
+          </h1>
+        </div>
+
+        <!-- Text 2 -->
+        <div class="absolute inset-0 flex flex-col items-start justify-center hero-text opacity-0 translate-y-20" id="hero-text-2">
+          <div class="bg-white/70 backdrop-blur-md p-8 rounded-3xl shadow-2xl max-w-lg border border-white/50">
+            <h2 class="text-4xl md:text-5xl font-serif font-semibold text-deepGreen">
+              Instant Relief
+            </h2>
+            <p class="mt-4 text-lg text-deepGreen/80 font-medium">
+              Clears blocked noses quickly, allowing you to breathe freely and comfortably.
+            </p>
+          </div>
+        </div>
+
+        <!-- Text 3 -->
+        <div class="absolute inset-0 flex flex-col items-end justify-center hero-text opacity-0 translate-y-20 text-right" id="hero-text-3">
+          <div class="bg-white/70 backdrop-blur-md p-8 rounded-3xl shadow-2xl max-w-lg border border-white/50 text-left">
+            <h2 class="text-4xl md:text-5xl font-serif font-semibold text-deepGreen">
+              Soothes Sore Throats
+            </h2>
+            <p class="mt-4 text-lg text-deepGreen/80 font-medium">
+              Natural extracts target irritation, calming discomfort instantly and promoting healing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Text 4 -->
+        <div class="absolute inset-0 flex flex-col items-center justify-center hero-text opacity-0 translate-y-20" id="hero-text-4">
+          <h2 class="text-6xl md:text-7xl font-serif font-semibold text-white drop-shadow-[0_4px_10px_rgba(0,0,0,0.5)] text-center">
+            Pure Ayurvedic Power
+          </h2>
+          <p class="mt-6 text-2xl text-white font-medium text-center drop-shadow-[0_4px_10px_rgba(0,0,0,0.8)]">
+            100% natural herbal care.
+          </p>
+          <div class="mt-10 pointer-events-auto flex gap-4">
+            <a href="https://wa.me/919995095222" class="px-8 py-4 rounded-full bg-deepGreen text-white font-medium shadow-xl hover:scale-105 transition-all duration-300">
+              Order Now
+            </a>
+            <button id="explore-btn" class="px-8 py-4 rounded-full border-2 border-white text-white font-medium hover:bg-white hover:text-deepGreen transition-all duration-300 shadow-sm">
+              Explore More
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Why Use -->
+  <section id="benefits" class="benefits-section py-32 px-6 bg-white relative z-30">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20 max-w-3xl mx-auto">
+        <h2 class="section-title text-5xl md:text-6xl font-serif font-semibold text-deepGreen">Why SURASA JYOTHI?</h2>
+        <p class="mt-6 text-xl text-deepGreen/70 font-light leading-relaxed">
+          A soothing Ayurvedic decongestant structurally formulated to support daily relief and fresher breathing.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Benefit Cards -->
+        <div class="benefit-card bg-ivory rounded-3xl p-10 flex flex-col items-start transition-all duration-500 border border-sageGreen/20 shadow-sm hover:shadow-xl hover:bg-white">
+          <span class="text-4xl font-serif text-mutedGold mb-6 opacity-80">01</span>
+          <h3 class="text-2xl font-serif font-medium text-deepGreen mb-4">Relieves Sore Throat</h3>
+          <p class="text-deepGreen/70 font-light">Soothes irritation and targets discomfort instantly through natural extracts.</p>
+        </div>
+        <div class="benefit-card bg-ivory rounded-3xl p-10 flex flex-col items-start transition-all duration-500 border border-sageGreen/20 shadow-sm hover:shadow-xl hover:bg-white">
+          <span class="text-4xl font-serif text-mutedGold mb-6 opacity-80">02</span>
+          <h3 class="text-2xl font-serif font-medium text-deepGreen mb-4">Clears Blocked Nose</h3>
+          <p class="text-deepGreen/70 font-light">Rapid relief from congestion. Breathe freely without harsh chemicals.</p>
+        </div>
+        <div class="benefit-card bg-ivory rounded-3xl p-10 flex flex-col items-start transition-all duration-500 border border-sageGreen/20 shadow-sm hover:shadow-xl hover:bg-white">
+          <span class="text-4xl font-serif text-mutedGold mb-6 opacity-80">03</span>
+          <h3 class="text-2xl font-serif font-medium text-deepGreen mb-4">Supports Cold Relief</h3>
+          <p class="text-deepGreen/70 font-light">Reduces typical cold symptoms quickly with Ayurvedic healing power.</p>
+        </div>
+        <div class="benefit-card bg-ivory rounded-3xl p-10 flex flex-col items-start transition-all duration-500 border border-sageGreen/20 shadow-sm hover:shadow-xl hover:bg-white">
+          <span class="text-4xl font-serif text-mutedGold mb-6 opacity-80">04</span>
+          <h3 class="text-2xl font-serif font-medium text-deepGreen mb-4">Eases Headaches</h3>
+          <p class="text-deepGreen/70 font-light">Soothes sinus pressure and reduces stress-induced migraines naturally.</p>
+        </div>
+        <div class="benefit-card bg-ivory rounded-3xl p-10 flex flex-col items-start transition-all duration-500 border border-sageGreen/20 shadow-sm hover:shadow-xl hover:bg-white">
+          <span class="text-4xl font-serif text-mutedGold mb-6 opacity-80">05</span>
+          <h3 class="text-2xl font-serif font-medium text-deepGreen mb-4">Refreshes Instantly</h3>
+          <p class="text-deepGreen/70 font-light">A sharp cooling sensation that invigorates your senses immediately.</p>
+        </div>
+        <div class="benefit-card bg-ivory rounded-3xl p-10 flex flex-col items-start transition-all duration-500 border border-sageGreen/20 shadow-sm hover:shadow-xl hover:bg-white">
+          <span class="text-4xl font-serif text-mutedGold mb-6 opacity-80">06</span>
+          <h3 class="text-2xl font-serif font-medium text-deepGreen mb-4">Pure Ayurvedic Safe</h3>
+          <p class="text-deepGreen/70 font-light">100% natural herbal care tailored for external and inhaled relief without side effects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Ingredients Showcase -->
+  <section class="ingredients-section bg-deepGreen text-ivory py-32 relative overflow-hidden px-6">
+    <!-- Abstract dark glow -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-darkContrast blur-[100px] rounded-full z-0 opacity-60"></div>
+    
+    <div class="max-w-7xl mx-auto relative z-10 grid lg:grid-cols-2 gap-16 items-center">
+      <div class="ingredient-text">
+        <h2 class="text-5xl md:text-6xl font-serif font-semibold mb-8">Pure Ayurvedic<br/>Ingredients</h2>
+        <p class="text-xl text-sageGreen font-light leading-relaxed mb-10 border-l-2 border-mutedGold pl-6">
+          Crafted with time-tested herbal extracts explicitly selected to support clear breathing and deep comfort.
+        </p>
+        <ul class="space-y-6 text-lg">
+          <li class="flex items-center gap-4 ingredient-item group">
+            <span class="w-14 h-14 rounded-full bg-sageGreen/10 flex items-center justify-center text-sageGreen shadow-inner border border-sageGreen/30 group-hover:bg-sageGreen/30 transition-colors">🌿</span>
+            <div><span class="font-medium text-white text-xl">Tulsi</span> <span class="text-sageGreen font-light block">for soothing comfort</span></div>
+          </li>
+          <li class="flex items-center gap-4 ingredient-item group">
+            <span class="w-14 h-14 rounded-full bg-sageGreen/10 flex items-center justify-center text-sageGreen shadow-inner border border-sageGreen/30 group-hover:bg-sageGreen/30 transition-colors">🌱</span>
+            <div><span class="font-medium text-white text-xl">Mint</span> <span class="text-sageGreen font-light block">for cooling freshness</span></div>
+          </li>
+          <li class="flex items-center gap-4 ingredient-item group">
+            <span class="w-14 h-14 rounded-full bg-sageGreen/10 flex items-center justify-center text-sageGreen shadow-inner border border-sageGreen/30 group-hover:bg-sageGreen/30 transition-colors">🍃</span>
+            <div><span class="font-medium text-white text-xl">Eucalyptus</span> <span class="text-sageGreen font-light block">for nasal relief</span></div>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="relative w-full h-[600px] flex justify-center items-center">
+         <!-- Product with Parallax Floating Items -->
+         <img src="images/product-surasa-jyothi.png" alt="Pure Ingredients" class="w-[280px] md:w-[350px] ingredient-bottle z-10 drop-shadow-[0_25px_35px_rgba(0,0,0,0.8)] filter transition-transform duration-700">
+         
+         <!-- Background aura for product pop -->
+         <div class="absolute inset-0 z-0 flex items-center justify-center opacity-70">
+           <div class="w-full h-full bg-[radial-gradient(circle_at_center,rgba(183,212,193,0.15)_0%,transparent_60%)]"></div>
+         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Product Photography Grid -->
+  <section class="gallery-section bg-ivory py-32 px-6 overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-20 max-w-3xl mx-auto">
+        <h2 class="text-5xl md:text-6xl font-serif font-semibold text-deepGreen">Discover the Details</h2>
+        <p class="mt-6 text-xl text-deepGreen/70 font-light">Elegance in every drop. Crafted with mindful attention to heritage and quality.</p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 gap-8 md:gap-16 items-start">
+        <div class="flex flex-col gap-8 md:gap-16 w-full photography-parallax-1">
+          <div class="rounded-[2rem] overflow-hidden shadow-2xl relative group">
+             <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none"></div>
+             <img src="images/product%20images/p1.jpg" alt="Surasa Jyothi Photography 1" class="w-full h-auto object-cover transform scale-105 group-hover:scale-110 transition-transform duration-1000">
+          </div>
+          <div class="rounded-[2rem] overflow-hidden shadow-2xl relative group">
+             <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none"></div>
+             <img src="images/product%20images/p3.jpg" alt="Surasa Jyothi Photography 3" class="w-full h-auto object-cover transform scale-105 group-hover:scale-110 transition-transform duration-1000">
+          </div>
+        </div>
+        <div class="flex flex-col gap-8 md:gap-16 mt-0 md:mt-32 w-full photography-parallax-2">
+          <div class="rounded-[2rem] overflow-hidden shadow-2xl relative group">
+             <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none"></div>
+             <img src="images/product%20images/p2.jpg" alt="Surasa Jyothi Photography 2" class="w-full h-auto object-cover transform scale-105 group-hover:scale-110 transition-transform duration-1000">
+          </div>
+          <div class="rounded-[2rem] overflow-hidden shadow-2xl relative group">
+             <div class="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none"></div>
+             <img src="images/product%20images/p4.jpg" alt="Surasa Jyothi Photography 4" class="w-full h-auto object-cover transform scale-105 group-hover:scale-110 transition-transform duration-1000">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Cinematic Experience Scroll -->
+  <section class="experience-section py-40 bg-white relative px-6 overflow-hidden h-[150vh]">
+    <div class="sticky top-1/2 -translate-y-1/2 max-w-5xl mx-auto text-center flex flex-col items-center justify-center" id="cinematic-container">
+      <h2 class="text-5xl md:text-7xl font-serif font-semibold text-deepGreen mb-12 cinematic-text absolute z-20">Spray. Inhale. Relief.</h2>
+      <div class="relative inline-block w-64 md:w-96 flex-shrink-0" id="experience-bottle-wrapper">
+         <div class="absolute inset-[-50%] bg-sageGreen blur-3xl opacity-0 rounded-full transition-opacity duration-1000" id="bottle-aura"></div>
+         <img src="images/product-surasa-jyothi.png" alt="Experience" class="w-full drop-shadow-2xl cinematic-bottle relative z-10">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Buy Now -->
+  <section class="buy-section py-32 px-6 bg-ivory">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-5xl md:text-6xl font-serif font-semibold text-deepGreen">Discover Daily Wellness</h2>
+      <p class="mt-6 text-xl text-deepGreen/70 font-light">Fast delivery • Trusted Ayurvedic care</p>
+      
+      <div class="mt-16 bg-white rounded-[3rem] shadow-2xl p-12 md:p-20 relative overflow-hidden border border-sageGreen/20 group">
+        <!-- Abstract shape -->
+        <div class="absolute -top-32 -right-32 w-96 h-96 bg-sageGreen opacity-10 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-1000"></div>
+        <div class="absolute -bottom-32 -left-32 w-96 h-96 bg-mutedGold opacity-10 rounded-full blur-3xl group-hover:scale-110 transition-transform duration-1000"></div>
+        
+        <img src="images/product-surasa-jyothi.png" alt="SURASA JYOTHI" class="w-56 mx-auto mb-10 drop-shadow-xl hover:scale-105 transition-transform duration-700 z-10 relative">
+        <h3 class="text-4xl md:text-5xl font-serif font-semibold text-deepGreen relative z-10">SURASA JYOTHI</h3>
+        <p class="mt-4 text-xl text-deepGreen/70 font-light relative z-10">Premium Ayurvedic Decongestant Spray</p>
+        
+        <a href="https://wa.me/919995095222" class="inline-flex items-center justify-center gap-3 mt-12 px-12 py-5 rounded-full bg-deepGreen text-white text-lg font-medium shadow-xl hover:shadow-deepGreen/40 hover:-translate-y-1 transition-all duration-300 relative z-10 w-full md:w-auto">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          Order on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sticky Whatsapp Button -->
+  <a href="https://wa.me/919995095222" target="_blank" class="fixed bottom-6 right-6 z-50 w-16 h-16 bg-[#25D366] text-white rounded-full flex justify-center items-center shadow-2xl hover:scale-110 hover:-translate-y-1 transition-all duration-300 group">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" class="group-hover:animate-pulse"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="py-16 text-center bg-deepGreen text-sageGreen border-t border-sageGreen/10 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom,rgba(183,212,193,0.1)_0%,transparent_70%)] pointer-events-none"></div>
+    <div class="relative z-10">
+      <h3 class="text-3xl font-serif font-semibold text-white tracking-widest mb-4">SURASA JYOTHI</h3>
+      <p class="text-lg font-light mb-8">Natural wellness for everyday relief.</p>
+      <div class="flex justify-center gap-6 text-sm">
+        <a href="https://wa.me/919995095222" class="hover:text-white transition-colors border-b border-transparent hover:border-white pb-1">Contact</a>
+        <a href="#" class="hover:text-white transition-colors border-b border-transparent hover:border-white pb-1">Privacy Policy</a>
+        <a href="#" class="hover:text-white transition-colors border-b border-transparent hover:border-white pb-1">Terms of Service</a>
+      </div>
+      <p class="mt-12 text-sm opacity-50">&copy; 2026 Surasa Jyothi Ayurvedic Wellness. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
